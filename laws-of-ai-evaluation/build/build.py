@@ -342,7 +342,17 @@ def layout(title, desc, body, depth=0, current=None, scripts=(), data=False, ski
     }
 
 
+def canonical_url(rel):
+    """Absolute URL for a generated page; index.html maps to its folder."""
+    rel = rel[: -len("index.html")] if rel.endswith("index.html") else rel
+    return "%s/%s" % (SITE["baseUrl"], rel)
+
+
 def write(rel, content):
+    if rel.endswith(".html") and 'rel="canonical"' not in content:
+        content = content.replace(
+            "</head>", '<link rel="canonical" href="%s">\n</head>' % esc(canonical_url(rel)), 1
+        )
     path = ROOT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8")
