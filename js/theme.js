@@ -21,4 +21,12 @@
 
   root.setAttribute('data-highlight', pickFresh(
     ['marker', 'rise', 'bloom', 'thicken'], 'highlight-style'));
+
+  // Apply saved manual color-mode override before first paint if set.
+  try {
+    var savedMode = localStorage.getItem('color-mode');
+    if (savedMode === 'light' || savedMode === 'dark') {
+      root.setAttribute('data-mode', savedMode);
+    }
+  } catch (e) {}
 })();

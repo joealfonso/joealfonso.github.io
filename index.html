@@ -38,233 +38,484 @@
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/styles.css" />
     <script src="js/theme.js"></script>
-</head>
-  <body>
+  </head>
+  <body class="page-home">
     <a class="skip-link" href="#main">Skip to main content</a>
 
     <!-- NAV -->
     <header class="site-header">
-      <nav class="nav" aria-label="Main">
+      <nav class="nav nav--editorial" aria-label="Main">
         <a href="index.html" class="nav__logo">Joseph Alfonso</a>
-        <button class="nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
-          <span class="nav__toggle-bar"></span>
-          <span class="nav__toggle-bar"></span>
-          <span class="nav__toggle-bar"></span>
-        </button>
-        <ul class="nav__links" id="nav-links">
-          <li><a href="pages/about.html">About</a></li>
-          <li><a href="pages/work.html">Work</a></li>
-          <li><a href="pages/writing.html">Writing</a></li>
-          <li><a href="pages/contact.html">Contact</a></li>
-          <li><a class="nav__callout" href="pages/side-projects.html">Side projects</a></li>
-        </ul>
+        <div class="nav__cluster">
+          <ul class="nav__links" id="nav-links">
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/work.html">Work</a></li>
+            <li><a href="pages/writing.html">Writing</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><a class="nav__callout" href="pages/side-projects.html">Side projects</a></li>
+          </ul>
+          <div class="nav__controls">
+            <div class="mode-switch" role="group" aria-label="Color mode">
+              <button
+                type="button"
+                class="mode-switch__btn mode-switch__btn--light"
+                data-mode-pick="light"
+                aria-label="Light mode"
+                aria-pressed="false"
+              ></button>
+              <button
+                type="button"
+                class="mode-switch__btn mode-switch__btn--dark"
+                data-mode-pick="dark"
+                aria-label="Dark mode"
+                aria-pressed="true"
+              ></button>
+            </div>
+            <button class="nav__toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+              <span class="nav__toggle-bar"></span>
+              <span class="nav__toggle-bar"></span>
+              <span class="nav__toggle-bar"></span>
+            </button>
+          </div>
+        </div>
       </nav>
     </header>
 
     <main id="main">
 
       <!-- HERO -->
-      <section class="hero">
+      <section class="hero hero--editorial" id="top">
         <div class="container">
-          <dl class="doc-header">
-            <div><dt>Name</dt><dd>Joseph Alfonso</dd></div>
-            <div><dt>Title</dt><dd>Principal Product Designer</dd></div>
-            <div><dt>Location</dt><dd>Seattle</dd></div>
-            <!-- Points at the newest post. Update it with the Latest writing card below. -->
-            <div class="doc-header__latest">
-              <dt>Latest</dt>
-              <dd><a href="pages/writing/designing-the-eval.html" class="hero__meta-link">Most AI evaluation decisions are design decisions</a> <span class="new-tag">New</span></dd>
+          <div class="grid-12">
+            <div class="hero__col">
+              <p class="hero__kicker">Joseph Alfonso &mdash; Principal Product Designer &middot; Seattle</p>
+              <h1 class="hero__headline hero__headline--display">
+                Enterprise systems <em class="hero__italic">at&nbsp;global&nbsp;scale,</em> and the problems nobody put in the brief.
+              </h1>
+              <p class="hero__subheadline hero__subheadline--editorial">
+                15+ years leading product design at Amazon and Discovery Education, from a document platform
+                with <mark>4.8&nbsp;billion records</mark> in 67&nbsp;countries to real-time collaboration tools
+                for K&ndash;12 classrooms. I also mentor designers at Designlab and the School of Visual Concepts.
+              </p>
+              <div class="hero__meta">
+                <a
+                  href="https://www.linkedin.com/in/jalfonsodesign/"
+                  class="hero__meta-item hero__meta-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >LinkedIn ↗</a>
+                <a href="pages/about.html" class="hero__meta-item hero__meta-link">About me</a>
+                <a href="mailto:J.ALFONSO84@gmail.com" class="hero__meta-item hero__meta-link">Email</a>
+              </div>
+              <!-- Points at the newest post. Update it with the Latest writing card below. -->
+              <p class="hero__latest">
+                <span class="new-tag">New</span>
+                <a href="pages/writing/designing-the-eval.html" class="hero__meta-link">Most AI evaluation decisions are design decisions →</a>
+              </p>
             </div>
-          </dl>
-          <h1 class="hero__headline">
-            I lead design on enterprise systems at global scale, and I find the problems nobody put in the brief.
-          </h1>
-          <p class="hero__subheadline">
-            15+ years in product design and leading design since 2014, from a document platform
-            with <mark>4.8&nbsp;billion records</mark> in 67&nbsp;countries to real-time collaboration tools
-            for K&ndash;12 classrooms. I also mentor early-career designers at Designlab and the School of
-            Visual Concepts.
-          </p>
-          <div class="hero__meta">
-            <a
-              href="https://www.linkedin.com/in/jalfonsodesign/"
-              class="hero__meta-item hero__meta-link"
-              target="_blank"
-              rel="noopener noreferrer"
-            >LinkedIn ↗</a>
-            <a href="pages/about.html" class="hero__meta-item hero__meta-link">About me</a>
-            <a href="mailto:J.ALFONSO84@gmail.com" class="hero__meta-item hero__meta-link">Email</a>
           </div>
         </div>
       </section>
 
-      <!-- SELECTED WORK -->
-      <section class="work">
+      <!-- 01 · WHAT I BRING -->
+      <section class="capabilities" id="what-i-bring">
         <div class="container">
-          <h2 class="section-heading">Selected work</h2>
+          <header class="section-rule">
+            <span class="section-rule__bar" aria-hidden="true"></span>
+            <h2 class="section-rule__label"><span class="section-rule__num">01</span> What I bring</h2>
+          </header>
 
-          <!-- Amazon EDM -->
-          <article class="feature feature--lead" data-card>
-            <img
-              class="feature__image"
-              src="images/projects/edm-cover.webp"
-              width="2400"
-              height="2110"
-              alt="Amazon Employee Document Management admin dashboard"
-              loading="lazy"
-            />
-            <div class="feature__body">
-              <p class="feature__eyebrow">Amazon &middot; 2020&ndash;May 2026</p>
-              <h3 class="feature__title">Employee Document Management and AI</h3>
-              <p class="feature__metric"><mark>$9M+ saved per year</mark></p>
-              <p class="feature__description">
-                Early in research I found employees using screen readers who had memorized
-                where menu items sat, because the product couldn&rsquo;t be read aloud. I led
-                the redesign of the platform behind 4.8 billion documents in 67 countries,
-                then designed how AI shows up across four of its product surfaces.
+          <ol class="capability-list">
+            <li class="capability-row grid-12">
+              <h3 class="capability-row__title">Enterprise systems at scale</h3>
+              <p class="capability-row__desc">
+                I lead UX direction for high-stakes operational platforms with complex legal, regional, and technical constraints &mdash; from Amazon&rsquo;s 4.8-billion-document HR platform across 67 countries (<mark>$9M+ saved annually</mark>) to K&ndash;12 tools for 4.5M+ educators and students.
               </p>
-              <a href="main/EDM.html" class="feature__cta card-link" aria-label="Read the case study: Employee Document Management and AI">Read the case study →</a>
-            </div>
-            <p class="margin-note"><span class="margin-note__mark" aria-hidden="true">&#8627;</span> None of our usability studies caught this. The people it affected most had stopped using the product the way we designed it, so they never showed up in the data.</p>
-          </article>
+              <ul class="capability-tags" aria-label="Enterprise systems areas">
+                <li class="capability-tag">Systems architecture</li>
+                <li class="capability-tag">Global compliance</li>
+                <li class="capability-tag">Multi-surface UX</li>
+                <li class="capability-tag">Governance</li>
+              </ul>
+            </li>
 
-          <!-- Self-Service Resignation -->
-          <article class="feature" data-card>
-            <img
-              class="feature__image"
-              src="images/resignation/Frame%2048095835.webp"
-              width="873"
-              height="1702"
-              alt="Self-Service Resignation explore hub showing alternative pathways for employees"
-              loading="lazy"
-            />
-            <div class="feature__body">
-              <p class="feature__eyebrow">Amazon &middot; A to Z app</p>
-              <h3 class="feature__title">Self-Service Resignation</h3>
-              <p class="feature__metric"><mark>Redesigning how employees quit</mark></p>
-              <p class="feature__description">
-                Resigning used to mean a form and a confirmation screen. I ran the leadership
-                workshops, built the business case, and pushed for a flow that shows people
-                their other options and treats the ones who still leave with respect.
+            <li class="capability-row grid-12">
+              <h3 class="capability-row__title">AI design &amp; evaluation</h3>
+              <p class="capability-row__desc">
+                I design how AI shows up across compliance-heavy workflows and own the evaluation bar models ship against &mdash; raising accuracy from 76% to 93% and cutting restricted-document errors from 4.1% to 0.6%.
               </p>
-              <a href="pages/resignation.html" class="feature__cta card-link" aria-label="Read the case study: Self-Service Resignation">Read the case study →</a>
-            </div>
-            <p class="margin-note"><span class="margin-note__mark" aria-hidden="true">&#8627;</span> &ldquo;Growth&rdquo; kept coming up in exit conversations. What people usually meant was access to training on <em>other</em> teams.</p>
-          </article>
+              <ul class="capability-tags" aria-label="AI design and evaluation areas">
+                <li class="capability-tag">AI evaluation</li>
+                <li class="capability-tag">Rubrics &amp; specs</li>
+                <li class="capability-tag">Human-in-the-loop</li>
+                <li class="capability-tag">AI prototyping</li>
+              </ul>
+            </li>
 
-          <!-- Discovery Education Studio -->
-          <article class="feature" data-card>
-            <img
-              class="feature__image"
-              src="images/projects/studio-cover.webp"
-              width="1400"
-              height="1046"
-              alt="Discovery Education Studio board with student-created content"
-              loading="lazy"
-            />
-            <div class="feature__body">
-              <p class="feature__eyebrow">Discovery Education</p>
-              <h3 class="feature__title">Discovery Education Studio</h3>
-              <p class="feature__metric"><mark>30% more repeat student engagement</mark></p>
-              <p class="feature__description">
-                Teachers and students were emailing, downloading and re-uploading files just to work together.
-                I led the design of Studio: shared boards where a class can create together and see each
-                other&rsquo;s cursors move live, on whatever device they have.
+            <li class="capability-row grid-12">
+              <h3 class="capability-row__title">Accessibility &amp; research</h3>
+              <p class="capability-row__desc">
+                I get into the room with users and stakeholders to find the gaps standard metrics miss &mdash; bringing Amazon&rsquo;s document platform to WCAG 2.1 AA compliance and running leadership workshops that reshaped employee exit flows.
               </p>
-              <a href="pages/studio.html" class="feature__cta card-link" aria-label="Read the case study: Discovery Education Studio">Read the case study →</a>
-            </div>
-            <p class="margin-note"><span class="margin-note__mark" aria-hidden="true">&#8627;</span> The first version handed everyone every control. We ended up hiding most of it behind sensible defaults and letting people reach for more.</p>
-          </article>
+              <ul class="capability-tags" aria-label="Accessibility and research areas">
+                <li class="capability-tag">WCAG 2.1 AA</li>
+                <li class="capability-tag">Field research</li>
+                <li class="capability-tag">Workshops</li>
+                <li class="capability-tag">Problem framing</li>
+              </ul>
+            </li>
 
+            <li class="capability-row grid-12">
+              <h3 class="capability-row__title">Design leadership</h3>
+              <p class="capability-row__desc">
+                I align engineering, legal, and executive teams around durable product strategy while growing designers through team management, design system governance (200+ contributors), and 11+ years mentoring at Designlab and SVC Seattle.
+              </p>
+              <ul class="capability-tags" aria-label="Design leadership areas">
+                <li class="capability-tag">Design strategy</li>
+                <li class="capability-tag">Team leadership</li>
+                <li class="capability-tag">Mentoring</li>
+                <li class="capability-tag">Alignment</li>
+              </ul>
+            </li>
+          </ol>
         </div>
       </section>
 
-      <!-- WRITING — when you publish, move the current latest post into the list below -->
-      <section class="writing-teaser">
+      <!-- 02 · SELECTED WORK -->
+      <section class="work work--editorial" id="work">
         <div class="container">
-          <h2 class="section-heading">Latest writing</h2>
-          <!-- Remove the "New" tags here and in the hero about a month after publishing. -->
-          <article class="latest-post latest-post--new" data-card>
-            <p class="latest-post__meta">
-              <span class="new-tag">New</span>
-              <time datetime="2026-11-22">Nov 22, 2026</time> &middot; Perspective &middot; 7 min read
-            </p>
-            <h3 class="latest-post__title">Most AI evaluation decisions are design decisions</h3>
-            <p class="latest-post__dek">
-              The rubric, the raters, and the test conditions shape what a model ships as much as any screen does.
-              The basics of AI evaluation for designers who shape model behavior, with an example eval spec.
-            </p>
-            <a href="pages/writing/designing-the-eval.html" class="latest-post__cta card-link" aria-label="Read the article: Most AI evaluation decisions are design decisions">Read the article →</a>
+          <header class="section-rule">
+            <span class="section-rule__bar" aria-hidden="true"></span>
+            <h2 class="section-rule__label"><span class="section-rule__num">02</span> Selected work</h2>
+          </header>
+
+          <!-- Flagship Lead Project: Amazon EDM -->
+          <article class="work-card work-card--lead" data-card>
+            <div class="work-card__media">
+              <img
+                class="work-card__image"
+                src="images/projects/edm-cover.webp"
+                width="2400"
+                height="2110"
+                alt="Amazon Employee Document Management admin dashboard"
+                loading="lazy"
+              />
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__content">
+                <h3 class="work-card__title">Employee Document Management and AI</h3>
+                <p class="work-card__metric"><mark>$9M+ saved per year</mark> &middot; 4.8B documents &middot; 67 countries</p>
+                <p class="work-card__desc">
+                  Early in research I found employees using screen readers who had memorized where menu items sat because the product couldn&rsquo;t be read aloud. I led the redesign of Amazon&rsquo;s global document platform, then designed how AI shows up across four of its product surfaces.
+                </p>
+                <p class="margin-note">
+                  <span class="margin-note__mark" aria-hidden="true">&#8627;</span>
+                  None of our usability studies caught this. The people it affected most had stopped using the product the way we designed it, so they never showed up in the data.
+                </p>
+              </div>
+              <div class="work-card__footer">
+                <span class="work-card__meta">Amazon &middot; 2020&ndash;2026</span>
+                <a href="main/EDM.html" class="work-card__cta card-link" aria-label="Read the case study: Employee Document Management and AI">Case study →</a>
+              </div>
+            </div>
           </article>
-          <ul class="writing-teaser__list">
-            <li>
-              <a href="pages/writing/accessibility-invisible-users.html">Your usability tests can&rsquo;t see the users who already left</a>
-            </li>
-            <li>
-              <a href="pages/writing/exit-flow-retention.html">Designing an exit flow that gives people a reason to stay</a>
-            </li>
-            <li>
-              <a href="pages/writing/ai-compliance-playbook.html">How to design AI features for compliance-heavy workflows</a>
-            </li>
-          </ul>
-          <a href="pages/writing.html" class="writing-teaser__all">All writing →</a>
+
+          <!-- Framed 6-Card Grid -->
+          <div class="work-grid">
+
+            <!-- Self-Service Resignation -->
+            <article class="work-card" data-card>
+              <div class="work-card__media work-card__media--portrait">
+                <img
+                  class="work-card__image"
+                  src="images/resignation/Frame%2048095835.webp"
+                  width="873"
+                  height="1702"
+                  alt="Self-Service Resignation explore hub showing alternative pathways for employees"
+                  loading="lazy"
+                />
+              </div>
+              <div class="work-card__body">
+                <div class="work-card__content">
+                  <h3 class="work-card__title">Self-Service Resignation</h3>
+                  <p class="work-card__desc">
+                    Ran the leadership workshops, built the business case, and redesigned how tens of thousands of employees quit &mdash; surfacing real alternatives first and treating departures with respect.
+                  </p>
+                </div>
+                <div class="work-card__footer">
+                  <span class="work-card__meta">Amazon &middot; A to Z app</span>
+                  <a href="pages/resignation.html" class="work-card__cta card-link" aria-label="Read the case study: Self-Service Resignation">Case study →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- AI Evaluation and Design -->
+            <article class="work-card" data-card>
+              <div class="work-card__media">
+                <img
+                  class="work-card__image"
+                  src="main/assets/img/MA2.png"
+                  width="1440"
+                  height="1680"
+                  alt="Employee Documents Admin project summary interface for compliance and AI evaluation"
+                  loading="lazy"
+                />
+              </div>
+              <div class="work-card__body">
+                <div class="work-card__content">
+                  <h3 class="work-card__title">AI evaluation and design</h3>
+                  <p class="work-card__desc">
+                    Owned the evaluation bar AI features ship against across four HR surfaces: lifted accuracy from 76% to 93%, cut restricted-document errors from 4.1% to 0.6%, and reduced HR task time by ~20%.
+                  </p>
+                </div>
+                <div class="work-card__footer">
+                  <span class="work-card__meta">Amazon &middot; AI systems</span>
+                  <a href="pages/ai-work.html" class="work-card__cta card-link" aria-label="Read the case study: AI evaluation and design">Case study →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Discovery Education Studio -->
+            <article class="work-card" data-card>
+              <div class="work-card__media">
+                <img
+                  class="work-card__image"
+                  src="images/projects/studio-cover.webp"
+                  width="1400"
+                  height="1046"
+                  alt="Discovery Education Studio board with student-created content"
+                  loading="lazy"
+                />
+              </div>
+              <div class="work-card__body">
+                <div class="work-card__content">
+                  <h3 class="work-card__title">Discovery Education Studio</h3>
+                  <p class="work-card__desc">
+                    Led end-to-end design of real-time collaborative boards where teachers and students create together on any classroom device, driving 30% more repeat student engagement.
+                  </p>
+                </div>
+                <div class="work-card__footer">
+                  <span class="work-card__meta">Discovery Ed &middot; 30% lift</span>
+                  <a href="pages/studio.html" class="work-card__cta card-link" aria-label="Read the case study: Discovery Education Studio">Case study →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Discovery Education Home -->
+            <article class="work-card" data-card>
+              <div class="work-card__media">
+                <img
+                  class="work-card__image"
+                  src="images/projects/home-cover.webp"
+                  width="2300"
+                  height="1291"
+                  alt="Discovery Education Home platform dashboard and navigation"
+                  loading="lazy"
+                />
+              </div>
+              <div class="work-card__body">
+                <div class="work-card__content">
+                  <h3 class="work-card__title">Discovery Education Home</h3>
+                  <p class="work-card__desc">
+                    Rebuilt the homepage and information architecture for 4.5M+ educators and students, lifting profile setup completion from 7% to 21%.
+                  </p>
+                </div>
+                <div class="work-card__footer">
+                  <span class="work-card__meta">Discovery Ed &middot; IA &amp; Nav</span>
+                  <a href="pages/home.html" class="work-card__cta card-link" aria-label="Read the case study: Discovery Education Home">Case study →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Media Player Redesign -->
+            <article class="work-card" data-card>
+              <div class="work-card__media">
+                <img
+                  class="work-card__image"
+                  src="images/projects/media-cover-new.webp"
+                  width="1280"
+                  height="1291"
+                  alt="Discovery Education redesigned classroom video player interface"
+                  loading="lazy"
+                />
+              </div>
+              <div class="work-card__body">
+                <div class="work-card__content">
+                  <h3 class="work-card__title">Media player redesign</h3>
+                  <p class="work-card__desc">
+                    Shipped short, research-validated design cycles on the core video player that K&ndash;12 students and teachers use every day.
+                  </p>
+                </div>
+                <div class="work-card__footer">
+                  <span class="work-card__meta">Discovery Ed &middot; Video</span>
+                  <a href="pages/player.html" class="work-card__cta card-link" aria-label="Read the case study: Media player redesign">Case study →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Laws of AI Evaluation -->
+            <article class="work-card" data-card>
+              <div class="work-card__media">
+                <img
+                  class="work-card__image work-card__image--bottom"
+                  src="images/projects/laws-of-ai-evaluation-cover.jpg"
+                  width="1200"
+                  height="630"
+                  alt="Laws of AI Evaluation field guide pattern cards"
+                  loading="lazy"
+                />
+              </div>
+              <div class="work-card__body">
+                <div class="work-card__content">
+                  <h3 class="work-card__title">Laws of AI Evaluation</h3>
+                  <p class="work-card__desc">
+                    Independent field guide and interactive toolkit of 26 sourced failure patterns turning enterprise AI evaluation lessons into practical checks for teams.
+                  </p>
+                </div>
+                <div class="work-card__footer">
+                  <span class="work-card__meta">Side project &middot; 2026</span>
+                  <a href="laws-of-ai-evaluation/index.html" class="work-card__cta card-link" aria-label="Explore Laws of AI Evaluation">Explore guide →</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
         </div>
       </section>
 
-      <!-- MORE WORK -->
-      <section class="work work--more">
+      <!-- 03 · HOW I WORK -->
+      <section class="principles" id="how-i-work">
         <div class="container">
-          <!-- More work -->
-          <h2 class="section-heading">More work</h2>
-          <ul class="work-list">
-            <li>
-              <div class="work-list__item" data-card>
-                <img class="work-list__thumb" src="main/assets/img/MA2.png" width="1440" height="1680" alt="" loading="lazy" />
-                <span class="work-list__text">
-                  <span class="work-list__title">AI evaluation and design</span>
-                  <span class="work-list__meta">Amazon &middot; Owned the bar AI features ship against: accuracy 76% &rarr; 93%, restricted-document errors 4.1% &rarr; 0.6%</span>
-                </span>
-                <a href="pages/ai-work.html" class="work-list__arrow card-link" aria-label="AI evaluation and design">→</a>
-              </div>
-            </li>
-            <li>
-              <div class="work-list__item" data-card>
-                <img class="work-list__thumb" src="images/projects/media-cover-new.webp" width="1280" height="1291" alt="" loading="lazy" />
-                <span class="work-list__text">
-                  <span class="work-list__title">Media player redesign</span>
-                  <span class="work-list__meta">Discovery Education &middot; Short design cycles on the video player students use most</span>
-                </span>
-                <a href="pages/player.html" class="work-list__arrow card-link" aria-label="Media player redesign">→</a>
-              </div>
-            </li>
-            <li>
-              <div class="work-list__item" data-card>
-                <img class="work-list__thumb" src="images/projects/home-cover.webp" width="2300" height="1291" alt="" loading="lazy" />
-                <span class="work-list__text">
-                  <span class="work-list__title">Discovery Education Home</span>
-                  <span class="work-list__meta">Discovery Education &middot; New homepage and navigation for the whole platform; profile setup completion 7% &rarr; 21%</span>
-                </span>
-                <a href="pages/home.html" class="work-list__arrow card-link" aria-label="Discovery Education Home">→</a>
-              </div>
-            </li>
-          </ul>
+          <header class="section-rule">
+            <span class="section-rule__bar" aria-hidden="true"></span>
+            <h2 class="section-rule__label"><span class="section-rule__num">03</span> How I work</h2>
+          </header>
+
+          <div class="principles-grid">
+            <div class="principle-item">
+              <h3 class="principle-item__title">Lead from the front</h3>
+              <p class="principle-item__body">
+                I don&rsquo;t wait to be handed a brief. I go find the right problem, build shared understanding across teams, and advocate for users in rooms where design doesn&rsquo;t always have a seat.
+              </p>
+            </div>
+
+            <div class="principle-item">
+              <h3 class="principle-item__title">Accessibility starts on day one</h3>
+              <p class="principle-item__body">
+                On Amazon&rsquo;s document platform I discovered screen-reader users had memorized menu positions because the product couldn&rsquo;t be read aloud. Inclusive design belongs in the foundation; retrofitting later rarely happens.
+              </p>
+            </div>
+
+            <div class="principle-item">
+              <h3 class="principle-item__title">Research is a team sport</h3>
+              <p class="principle-item__body">
+                I&rsquo;ve run workshops with HR administrators in Germany and visited Amazon facilities to observe real workflows. The insights that change a product come from being in the room, not just circulating a report.
+              </p>
+            </div>
+
+            <div class="principle-item">
+              <h3 class="principle-item__title">Complexity is the starting point</h3>
+              <p class="principle-item__body">
+                Legal rules, country-specific constraints, competing stakeholders, and legacy systems are where enterprise design gets interesting. Most of the decisions I&rsquo;m proudest of came directly out of a constraint someone thought couldn&rsquo;t move.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 · LATEST WRITING -->
+      <section class="writing-teaser writing-teaser--editorial" id="writing">
+        <div class="container">
+          <header class="section-rule">
+            <span class="section-rule__bar" aria-hidden="true"></span>
+            <h2 class="section-rule__label"><span class="section-rule__num">04</span> Latest writing</h2>
+          </header>
+
+          <div class="grid-12 writing-spine">
+            <div class="writing-spine__aside">
+              <p class="writing-spine__note">
+                Field notes and playbooks on AI evaluation, accessibility, and leading enterprise design at scale.
+              </p>
+              <a href="pages/writing.html" class="writing-teaser__all">All writing →</a>
+            </div>
+
+            <div class="writing-spine__main">
+              <!-- Remove the "New" tags here and in the hero about a month after publishing. -->
+              <article class="latest-post latest-post--new" data-card>
+                <p class="latest-post__meta">
+                  <span class="new-tag">New</span>
+                  <time datetime="2026-11-22">Nov 22, 2026</time> &middot; Perspective &middot; 7 min read
+                </p>
+                <h3 class="latest-post__title">Most AI evaluation decisions are design decisions</h3>
+                <p class="latest-post__dek">
+                  The rubric, the raters, and the test conditions shape what a model ships as much as any screen does.
+                  The basics of AI evaluation for designers who shape model behavior, with an example eval spec.
+                </p>
+                <a href="pages/writing/designing-the-eval.html" class="latest-post__cta card-link" aria-label="Read the article: Most AI evaluation decisions are design decisions">Read the article →</a>
+              </article>
+
+              <ul class="writing-teaser__list">
+                <li>
+                  <a href="pages/writing/accessibility-invisible-users.html">Your usability tests can&rsquo;t see the users who already left</a>
+                </li>
+                <li>
+                  <a href="pages/writing/exit-flow-retention.html">Designing an exit flow that gives people a reason to stay</a>
+                </li>
+                <li>
+                  <a href="pages/writing/ai-compliance-playbook.html">How to design AI features for compliance-heavy workflows</a>
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
     </main>
 
-    <!-- FOOTER -->
-    <footer class="site-footer">
-      <div class="site-footer__inner">
-        <p class="site-footer__copy">&copy; 2026 Joseph Alfonso. Hand-coded in HTML and CSS, set in Source Serif 4 and Instrument Sans.</p>
-        <nav class="site-footer__links" aria-label="Social links">
-          <a
-            href="https://www.linkedin.com/in/jalfonsodesign/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >LinkedIn ↗</a>
-          <a href="mailto:J.ALFONSO84@gmail.com">Email</a>
-        </nav>
+    <!-- CLOSING CONTACT FOOTER -->
+    <footer class="closing-footer" id="contact">
+      <div class="container">
+        <div class="closing-footer__inner grid-12">
+          <div class="closing-footer__rail">
+            <span class="closing-footer__bar" aria-hidden="true"></span>
+            <h2 class="closing-footer__label">Contact</h2>
+          </div>
+
+          <div class="closing-footer__main">
+            <p class="closing-footer__headline">
+              Let&rsquo;s solve <em class="closing-footer__italic">the hard problems.</em>
+            </p>
+            <p class="closing-footer__sub">
+              Open to Staff and Principal product design roles. If your team has a complex product with high-stakes constraints, I&rsquo;d like to hear about it.
+            </p>
+
+            <ul class="contact-rows">
+              <li>
+                <a href="mailto:J.ALFONSO84@gmail.com" class="contact-row">
+                  <span class="contact-row__key">Email</span>
+                  <span class="contact-row__val">J.ALFONSO84@gmail.com</span>
+                  <span class="contact-row__arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/jalfonsodesign/"
+                  class="contact-row"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-row__key">LinkedIn</span>
+                  <span class="contact-row__val">in/jalfonsodesign</span>
+                  <span class="contact-row__arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+            </ul>
+
+            <p class="closing-footer__copy">
+              &copy; 2026 Joseph Alfonso. Hand-coded in HTML and CSS, set in Source Serif 4 and Instrument Sans.
+            </p>
+          </div>
+        </div>
       </div>
     </footer>
 
