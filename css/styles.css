@@ -3658,11 +3658,15 @@ html:has(.lightbox[open]) { overflow: hidden; }
   margin-top: var(--space-2);
 }
 
-/* 6-Card Grid */
+/* Framed Card Grid */
 .work-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-6);
+}
+
+.work-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 /* --- 03 · How I Work (Borderless Principles Grid) --- */
