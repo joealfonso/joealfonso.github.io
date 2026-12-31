@@ -21,6 +21,37 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // ─── Color mode toggle (Light / Dark swatches) ────────────────────────────
+  const modeButtons = document.querySelectorAll('[data-mode-pick]');
+  if (modeButtons.length) {
+    const lightQuery = window.matchMedia('(prefers-color-scheme: light)');
+
+    const currentMode = () => {
+      const explicit = document.documentElement.getAttribute('data-mode');
+      if (explicit === 'light' || explicit === 'dark') return explicit;
+      return lightQuery.matches ? 'light' : 'dark';
+    };
+
+    const syncButtons = () => {
+      const active = currentMode();
+      modeButtons.forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.modePick === active));
+      });
+    };
+
+    modeButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const next = btn.dataset.modePick;
+        document.documentElement.setAttribute('data-mode', next);
+        try { localStorage.setItem('color-mode', next); } catch (e) {}
+        syncButtons();
+      });
+    });
+
+    lightQuery.addEventListener('change', syncButtons);
+    syncButtons();
+  }
+
   // ─── Highlighter-pen text selection ───────────────────────────────────────
   // Each new selection picks up the next pen color (see ::selection in
   // styles.css). Starts on a random pen so the first one varies too.
