@@ -22,6 +22,23 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ─── Color mode toggle (Light / Dark swatches) ────────────────────────────
+  // Homepage ships the toggle in HTML; inject the same swatch switcher on
+  // subpages that have a .nav bar so visitors can toggle modes everywhere.
+  const siteNav = document.querySelector('.nav');
+  if (siteNav && !siteNav.querySelector('.mode-switch')) {
+    const modeSwitch = document.createElement('div');
+    modeSwitch.className = 'mode-switch';
+    modeSwitch.setAttribute('role', 'group');
+    modeSwitch.setAttribute('aria-label', 'Color mode');
+    modeSwitch.innerHTML = `
+      <button type="button" class="mode-switch__btn mode-switch__btn--light" data-mode-pick="light" aria-label="Light mode" aria-pressed="false"></button>
+      <button type="button" class="mode-switch__btn mode-switch__btn--dark" data-mode-pick="dark" aria-label="Dark mode" aria-pressed="true"></button>
+    `;
+    const toggleBtn = siteNav.querySelector('.nav__toggle');
+    if (toggleBtn) siteNav.insertBefore(modeSwitch, toggleBtn);
+    else siteNav.appendChild(modeSwitch);
+  }
+
   const modeButtons = document.querySelectorAll('[data-mode-pick]');
   if (modeButtons.length) {
     const lightQuery = window.matchMedia('(prefers-color-scheme: light)');
