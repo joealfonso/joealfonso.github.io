@@ -3375,10 +3375,11 @@ html:has(.lightbox[open]) { overflow: hidden; }
   font-family: var(--font-sans);
   font-size: clamp(2.35rem, 5vw, 4.5rem);
   font-weight: var(--weight-bold);
-  line-height: 1.02;
+  line-height: 1.04;
   letter-spacing: -0.035em;
   color: var(--color-text);
-  max-width: 22ch;
+  max-width: 20ch;
+  text-wrap: balance;
   margin-bottom: var(--space-6);
 }
 
@@ -3749,6 +3750,7 @@ html:has(.lightbox[open]) { overflow: hidden; }
   letter-spacing: -0.035em;
   color: var(--footer-text);
   max-width: 14ch;
+  text-wrap: balance;
   margin-bottom: var(--space-5);
 }
 
