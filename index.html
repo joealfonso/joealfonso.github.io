@@ -86,33 +86,31 @@
       <!-- HERO -->
       <section class="hero hero--editorial" id="top">
         <div class="container">
-          <div class="grid-12">
-            <div class="hero__col">
-              <p class="hero__kicker">Joseph Alfonso &mdash; Principal Product Designer &middot; Seattle</p>
-              <h1 class="hero__headline hero__headline--display">
-                Enterprise systems <em class="hero__italic">at&nbsp;global&nbsp;scale,</em> and the problems nobody put in the brief.
-              </h1>
-              <p class="hero__subheadline hero__subheadline--editorial">
-                15+ years leading product design at Amazon and Discovery Education, from a document platform
-                with <mark>4.8&nbsp;billion records</mark> in 67&nbsp;countries to real-time collaboration tools
-                for K&ndash;12 classrooms. I also mentor designers at Designlab and the School of Visual Concepts.
-              </p>
-              <div class="hero__meta">
-                <a
-                  href="https://www.linkedin.com/in/jalfonsodesign/"
-                  class="hero__meta-item hero__meta-link"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >LinkedIn ↗</a>
-                <a href="pages/about.html" class="hero__meta-item hero__meta-link">About me</a>
-                <a href="mailto:J.ALFONSO84@gmail.com" class="hero__meta-item hero__meta-link">Email</a>
-              </div>
-              <!-- Points at the newest post. Update it with the Latest writing card below. -->
-              <p class="hero__latest">
-                <span class="new-tag">New</span>
-                <a href="pages/writing/designing-the-eval.html" class="hero__meta-link">Most AI evaluation decisions are design decisions →</a>
-              </p>
+          <div class="hero__inner">
+            <p class="hero__kicker">Joseph Alfonso &mdash; Principal Product Designer &middot; Seattle</p>
+            <h1 class="hero__headline hero__headline--display">
+              Enterprise systems <em class="hero__italic">at&nbsp;global&nbsp;scale,</em> and the problems nobody put in the brief.
+            </h1>
+            <p class="hero__subheadline hero__subheadline--editorial">
+              15+ years leading product design at Amazon and Discovery Education, from a document platform
+              with <mark>4.8&nbsp;billion records</mark> in 67&nbsp;countries to real-time collaboration tools
+              for K&ndash;12 classrooms. I also mentor designers at Designlab and the School of Visual Concepts.
+            </p>
+            <div class="hero__meta">
+              <a
+                href="https://www.linkedin.com/in/jalfonsodesign/"
+                class="hero__meta-item hero__meta-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >LinkedIn ↗</a>
+              <a href="pages/about.html" class="hero__meta-item hero__meta-link">About me</a>
+              <a href="mailto:J.ALFONSO84@gmail.com" class="hero__meta-item hero__meta-link">Email</a>
             </div>
+            <!-- Points at the newest post. Update it with the Latest writing card below. -->
+            <p class="hero__latest">
+              <span class="new-tag">New</span>
+              <a href="pages/writing/designing-the-eval.html" class="hero__meta-link">Most AI evaluation decisions are design decisions →</a>
+            </p>
           </div>
         </div>
       </section>
@@ -454,29 +452,23 @@
             <a href="pages/writing.html" class="section-rule__link">All writing →</a>
           </header>
 
-          <div class="grid-12 writing-spine">
-            <div class="writing-spine__aside">
-              <p class="writing-spine__note">
-                Field notes and playbooks on AI evaluation, accessibility, and leading enterprise design at scale.
+          <div class="writing-split">
+            <!-- Remove the "New" tags here and in the hero about a month after publishing. -->
+            <article class="latest-post latest-post--new" data-card>
+              <p class="latest-post__meta">
+                <span class="new-tag">New</span>
+                <time datetime="2026-11-22">Nov 22, 2026</time> &middot; Perspective &middot; 7 min read
               </p>
-              <a href="pages/writing.html" class="writing-teaser__all">All writing →</a>
-            </div>
+              <h3 class="latest-post__title">Most AI evaluation decisions are design decisions</h3>
+              <p class="latest-post__dek">
+                The rubric, the raters, and the test conditions shape what a model ships as much as any screen does.
+                The basics of AI evaluation for designers who shape model behavior, with an example eval spec.
+              </p>
+              <a href="pages/writing/designing-the-eval.html" class="latest-post__cta card-link" aria-label="Read the article: Most AI evaluation decisions are design decisions">Read the article →</a>
+            </article>
 
-            <div class="writing-spine__main">
-              <!-- Remove the "New" tags here and in the hero about a month after publishing. -->
-              <article class="latest-post latest-post--new" data-card>
-                <p class="latest-post__meta">
-                  <span class="new-tag">New</span>
-                  <time datetime="2026-11-22">Nov 22, 2026</time> &middot; Perspective &middot; 7 min read
-                </p>
-                <h3 class="latest-post__title">Most AI evaluation decisions are design decisions</h3>
-                <p class="latest-post__dek">
-                  The rubric, the raters, and the test conditions shape what a model ships as much as any screen does.
-                  The basics of AI evaluation for designers who shape model behavior, with an example eval spec.
-                </p>
-                <a href="pages/writing/designing-the-eval.html" class="latest-post__cta card-link" aria-label="Read the article: Most AI evaluation decisions are design decisions">Read the article →</a>
-              </article>
-
+            <div class="writing-split__recent">
+              <p class="writing-split__label">More articles</p>
               <ul class="writing-teaser__list">
                 <li>
                   <a href="pages/writing/accessibility-invisible-users.html">Your usability tests can&rsquo;t see the users who already left</a>
@@ -498,21 +490,23 @@
     <!-- CLOSING CONTACT FOOTER -->
     <footer class="closing-footer" id="contact">
       <div class="container">
-        <div class="closing-footer__inner grid-12">
-          <div class="closing-footer__rail">
-            <span class="closing-footer__bar" aria-hidden="true"></span>
-            <span class="closing-footer__num">05</span>
-            <h2 class="closing-footer__label">Contact</h2>
-          </div>
+        <div class="closing-footer__header">
+          <span class="closing-footer__bar" aria-hidden="true"></span>
+          <span class="closing-footer__num">05</span>
+          <h2 class="closing-footer__label">Contact</h2>
+        </div>
 
-          <div class="closing-footer__main">
+        <div class="closing-footer__split">
+          <div class="closing-footer__intro">
             <p class="closing-footer__headline">
               Let&rsquo;s solve <em class="closing-footer__italic">the hard problems.</em>
             </p>
             <p class="closing-footer__sub">
               Open to Staff and Principal product design roles. If your team has a complex product with high-stakes constraints, I&rsquo;d like to hear about it.
             </p>
+          </div>
 
+          <div class="closing-footer__actions">
             <ul class="contact-rows">
               <li>
                 <a href="mailto:J.ALFONSO84@gmail.com" class="contact-row">
@@ -534,12 +528,12 @@
                 </a>
               </li>
             </ul>
-
-            <p class="closing-footer__copy">
-              &copy; 2026 Joseph Alfonso. Hand-coded in HTML and CSS, set in Source Serif 4 and Instrument Sans.
-            </p>
           </div>
         </div>
+
+        <p class="closing-footer__copy">
+          &copy; 2026 Joseph Alfonso. Hand-coded in HTML and CSS, set in Source Serif 4 and Instrument Sans.
+        </p>
       </div>
     </footer>
 
